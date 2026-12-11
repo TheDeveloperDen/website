@@ -1,7 +1,7 @@
 {
 	"type": "application",
 	"source-directories": ["src", "app", ".elm-pages", "gen"],
-	"elm-version": "0.19.1",
+	"elm-version": "0.19.3",
 	"dependencies": {
 		"direct": {
 			"avh4/elm-color": "1.0.0",
