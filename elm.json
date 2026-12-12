@@ -24,7 +24,7 @@
 			"elm/svg": "1.0.1",
 			"elm/time": "1.0.0",
 			"elm/url": "1.0.0",
-			"elm/virtual-dom": "1.0.5",
+			"elm/virtual-dom": "1.0.6",
 			"elm-community/dict-extra": "2.4.0",
 			"elm-community/list-extra": "8.7.0",
 			"elm-community/result-extra": "2.4.0",
