@@ -54,7 +54,7 @@
 			"elmcraft/core-extra": "2.3.0",
 			"fredcy/elm-parseint": "2.0.1",
 			"mdgriffith/style-elements": "5.0.2",
-			"miniBill/elm-unicode": "1.1.1",
+			"miniBill/elm-unicode": "1.1.2",
 			"pithub/elm-parser-bug-workaround": "1.0.0",
 			"pithub/elm-parser-extra": "1.0.0",
 			"robinheghan/murmur3": "1.0.0",
